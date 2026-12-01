@@ -7,5 +7,5 @@
 # It does not recognise the sudo-rs password prompt on Ubuntu 26.04. If
 # Ansible needs a sudo password there, set ansible_become_exe: sudo.ws
 # (see inventory/hosts.example.yml).
-ansible-core>=2.21.5,<2.22
-ansible-lint==26.10.1
+ansible-core>=2.22.0,<2.23
+ansible-lint==26.11.0
